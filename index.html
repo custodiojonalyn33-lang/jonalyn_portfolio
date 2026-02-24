@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jonalyn Custodio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <!-- Background Decorations -->
+  <div class="background-globes">
+    <div class="globe globe-1"></div>
+    <div class="globe globe-2"></div>
+    <div class="globe globe-3"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="#home">Jonalyn Custodio<span class="accent-dot">.</span></a>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#activities" class="nav-link">Activities</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a class="btn btn-sm admin-link" href="admin.html">Portfolio</a></li>
+        </ul>
+
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="hero-content fade-in-up">
+          <span class="hero-greeting">Hello, I'm</span>
+          <h1 class="hero-title">Jonalyn B. Custodio</h1>
+          <p class="hero-subtitle">BS Information Technology Student</p>
+          <p class="hero-description">
+            Eastern Visayas State University - Tanauan Campus
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#activities">View My Activities</a>
+            <a class="btn btn-secondary" href="#about">More About Me</a>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE PROFILE IMAGE -->
+        <div class="hero-visual fade-in-up delay-1">
+          <div class="profile-card-wrapper">
+            <div class="profile-card-inner">
+              <img id="profileImage" src="jonalyn.jpg.jpg" alt="Jonalyn Custodio" class="profile-image">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+
+        <div class="section-header center-text">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-lead">Passionate about technology and continuous learning.</p>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-card glass-card fade-in-up">
+            <div class="card-icon">✨</div>
+            <h3>Short Background</h3>
+            <p>
+              I am a third-year Information Technology student who is doing my best to grow and learn more about web
+              development and system design. I enjoy exploring new technologies and improving my skills step by step.
+              Each project in my portfolio reflects my effort, progress, and dedication to becoming better in my field.
+          </div>
+
+          <div class="about-card glass-card fade-in-up delay-1">
+            <div class="card-icon">🎓</div>
+            <h3>Education</h3>
+            <p>
+              Currently pursuing a <strong>BS in Information Technology</strong>
+              at Eastern Visayas State University - Tanauan Campus.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES SECTION -->
+    <section id="activities" class="section activities-section">
+      <div class="container">
+
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Portfolio</span>
+            <h2 class="section-title">My Activities</h2>
+          </div>
+
+          <div class="controls-wrapper">
+            <div class="search-box">
+              <i class="search-icon">🔍</i>
+              <input id="searchInput" type="search" placeholder="Search activities..." />
+            </div>
+          </div>
+        </div>
+
+        <div id="activitiesGrid" class="activities-grid">
+          <!-- Activity Cards will be injected here -->
+        </div>
+
+        <div id="emptyState" class="empty-state">
+          <div class="empty-icon">📂</div>
+          <p>No activities found yet.</p>
+          <a href="admin.html" class="btn btn-primary" style="margin-top:16px">+ Add Your First Activity</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header center-text">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-lead">Feel free to reach out for collaborations, questions, or just to say hi!</p>
+        </div>
+
+        <div class="contact-grid fade-in-up">
+          <!-- Contact Form -->
+          <form id="contactForm" class="contact-form glass-card">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message..." rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+
+          <!-- Contact Info -->
+          <div class="contact-info glass-card fade-in-up delay-1">
+            <h3>Contact Information</h3>
+            <p>📧 Email: <a href="mailto:your.email@example.com">custodiojonalyn33@gmail.com</a></p>
+            <p>📞 Phone: <a href="tel:+639XXXXXXXXX">+63 915 537 2800</a></p>
+            <p>📍 Location: Tanauan, Leyte, Philippines</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <div class="footer-brand">
+        JO<span class="accent-dot">.</span>
+      </div>
+
+      <div class="footer-copyright">
+        © <span id="year"></span> Jonalyn Custodio — BSIT Student
+      </div>
+
+      <div class="footer-socials">
+        <!-- Add social links here -->
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-wrapper">
+      <button id="modalClose" class="modal-close-btn" aria-label="Close modal">✕</button>
+      <div id="modalBody" class="modal-body-content">
+        <!-- Dynamic Content -->
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
